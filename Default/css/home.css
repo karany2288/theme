@@ -1,0 +1,275 @@
+/* --------------------------
+Default Code 
+-----------------------------*/
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: rgb(246 242 240);
+}
+
+.col_sm1 {
+    width: 100%;
+}
+
+.col_sm2 {
+    width: 48%;
+    float: left;
+    margin: 1%;
+}
+
+.col_sm3 {
+    width: 31%;
+    float: left;
+    margin: 1%;
+}
+
+.col_sm4 {
+    width: 23%;
+    margin: 1%;
+    float: left;
+}
+
+.col_sm44 {
+    width: 28%;
+    margin: 1%;
+    float: left;
+}
+
+.col_sm8 {
+    width: 58%;
+    float: left;
+    margin: 1%;
+}
+
+.col_sm88 {
+    width: 38%;
+    float: left;
+    margin: 1%;
+}
+
+.clear {
+    clear: both;
+}
+
+.top {
+    width: 98%;
+    margin: 0 auto;
+    max-width: 1600px;
+}
+
+.top2 {
+    width: 85%;
+    margin: 0 auto;
+}
+
+.top3 {
+    width: 85%;
+    margin: 0 auto;
+}
+
+.logo {
+    width: 242px;
+    float: left;
+}
+
+.navbarrr {
+    width: fit-content;
+    float: right;
+    margin: 1%;
+}
+
+
+.fix_nav {
+    position: absolute;
+    z-index: 9999;
+    background: transparent;
+}
+
+.img {
+    width: 100%;
+}
+
+.logo_img {
+    width: 100%;
+}
+
+.bg_clr222 {
+    background: white;
+}
+
+.footer-icon {
+    text-align: center;
+    margin-top: -23%;
+}
+
+
+/*-----------------------------
+Whatsapp up
+-----------------------------*/
+
+.whatsapp_float {
+    text-decoration: none;
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 100px;
+    right: 10px;
+    background-color: #25d366;
+    color: #fff;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 3px #999;
+    z-index: 100;
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+}
+
+.whatsapp-icon {
+    margin-top: 16px;
+}
+
+/*--------------------------------------------------------------
+top_arrow
+--------------------------------------------------------------*/
+.top_arrow {
+	width: 45px;
+	height: 45px;
+	position: fixed;
+	display: flex;
+	right: 1%;
+	bottom: 2.5%;
+	transition-duration: 1s;
+	font-size: 20px;
+	cursor: pointer;
+	color: #fff;
+	z-index: 9999;
+	background-color: #03c2e4;
+	border-radius: 50%;
+	align-items: center;
+	justify-content: center;
+}
+
+.top_arrow:hover {
+	background-color: #3f3f3f;
+}
+
+
+
+/*------------------------------------------
+footer
+------------------------------------------*/
+
+.ftr h3{
+    font-size: 20px !important;
+    margin-bottom: 0px !important;
+    padding-top: 7px !important;
+    font-weight: 600 !important;
+    font-family: 'Didact Gothic', sans-serif !important;
+    color: #613228 !important;
+}
+
+.ftr p{
+    font-size: 18px;
+    line-height: 140%;
+    color: #000;
+    font-family: 'Didact Gothic', sans-serif;
+    font-weight: 400;
+    margin-top: 5px;
+}
+
+.ftr_btn h3{
+    font-size: 20px !important;
+    margin-bottom: 0px !important;
+    padding-top: 7px !important;
+    font-weight: 600 !important;
+    font-family: 'Didact Gothic', sans-serif !important;
+    color: #613228 !important;
+}
+
+.ftr_btn p{
+    font-size: 16px;
+    line-height: 140%;
+    color: #000;
+    font-family: 'Didact Gothic', sans-serif;
+    font-weight: 400;
+    margin:0 !important;
+}
+.ftr_btn a{
+    color: #000;
+}
+
+.ftr_flex{
+    display: flex;
+    gap: 26px;
+    justify-content: center;
+}
+
+
+.ftr a{
+    color: #000;
+}
+
+
+.ftr_right{
+    text-align: right;
+}
+
+.fa-brands{
+    font-size: 14px;
+}
+
+.fa-whatsapp{
+    font-size: 35px;
+}
+
+
+
+/*------------------------------------------
+Main Code 
+------------------------------------------*/
+
+
+
+
+/*------------------------------------------
+Responsive Code 
+------------------------------------------*/
+@media only screen and (max-width :1600px) { }
+
+@media only screen and (max-width :1500px) { }
+
+@media only screen and (max-width :1400px) { }
+
+@media only screen and (max-width :1300px) { }
+
+
+
+@media only screen and (max-width :1200px) {}
+
+@media screen and (max-width: 1100px) {}
+
+@media only screen and (max-width :1000px) {}
+
+
+@media only screen and (max-width:960px) {}
+
+@media only screen and (max-width:800px) {}
+
+
+@media only screen and (max-width : 700px){}
+
+@media only screen and (max-width:600px) {}
+
+@media only screen and (max-width:500px) {}
+
+
+@media only screen and (max-width:400px) {}
+
+@media only screen and (max-width:360px) {}
